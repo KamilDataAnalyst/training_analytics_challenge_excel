@@ -6,7 +6,7 @@ Celem projektu było uporządkowanie danych, przeanalizowanie aktywności trenin
 
 ## 👀 1. Podgląd projektu
 
-![Training Analytics – dashboard](images/dashboard.png)
+<img width="800" height="450" alt="Dashboard" src="https://github.com/user-attachments/assets/a1c871be-de86-41f3-8354-0fc9d55d4fd4" />
 
 Dashboard zawiera:
 - Karty KPI przedstawiające najważniejsze statystyki.
