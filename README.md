@@ -6,7 +6,8 @@ Celem projektu było uporządkowanie danych, przeanalizowanie aktywności trenin
 
 ## 👀 1. Podgląd projektu
 
-<img width="800" height="450" alt="Dashboard" src="https://github.com/user-attachments/assets/a1c871be-de86-41f3-8354-0fc9d55d4fd4" />
+<img width="800" height="450" alt="Dashboard" src="https://github.com/user-attachments/assets/6767c523-c391-494f-8eff-fc91af42207e" />
+
 
 Dashboard zawiera:
 - Karty KPI przedstawiające najważniejsze statystyki.
